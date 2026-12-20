@@ -1,0 +1,46 @@
+[
+  {
+    "type": "website",
+    "title": "Urban Pulse AI",
+    "description": "Nationwide smart city and multi-modal transit intelligence platform covering 92+ cities and districts with zero synthetic data. Streams live air-quality metrics (AQI, PM2.5, PM10, NO2, SO2, CO) from Open-Meteo APIs and tracks Metro, Electric Bus, Vande Bharat and Water Metro fleets with 3-second coordinate updates. Glassmorphic dashboard with auto-fly search, Smart Parking module and anomaly alerts, deployed on Vercel. Built with Next.js 16, TypeScript, Leaflet.js, Tailwind CSS v4 and Recharts.",
+    "media": "https://github.com/harshil2005x",
+    "role": "Next.js · TypeScript · Leaflet.js · Recharts",
+    "category": "Web",
+    "image": "./Asset/img/projects/urban-pulse-ai.jpg",
+    "gallery": [
+      "./Asset/img/projects/urban-pulse-ai.jpg",
+      "./Asset/img/projects/urban-pulse-radar.jpg"
+    ]
+  },
+  {
+    "type": "website",
+    "title": "Reality Prediction Engine",
+    "description": "Full-stack multi-agent simulation platform that models uncertain socio-economic outcomes. A FastAPI and NetworkX engine runs a 1,000-pass Monte Carlo simulation with Bayesian probability models over an 8-node causal network and a 5-year horizon, clusters outcomes with NumPy, and produces 4 future-scenario timelines in a D3.js dashboard with a zero-database, low-latency architecture.",
+    "media": "https://github.com/harshil2005x",
+    "role": "Python · FastAPI · NetworkX · NumPy · D3.js",
+    "category": "AI/ML",
+    "image": "./Asset/img/projects/reality-prediction-engine.jpg",
+    "gallery": [
+      "./Asset/img/projects/reality-prediction-engine.jpg",
+      "./Asset/img/projects/reality-prediction-concept.jpg"
+    ]
+  },
+  {
+    "type": "website",
+    "title": "IRIS AI",
+    "description": "AI-powered virtual assistant that handles natural-language conversations and executes multi-step requests. A modular agent architecture picks the right tool for each intent, integrating stock research, web search and information retrieval APIs, with prompt engineering and context management for accurate, context-aware LLM responses.",
+    "media": "https://github.com/harshil2005x",
+    "role": "Python · LangChain · LLMs · Streamlit",
+    "category": "AI/ML",
+    "image": "./Asset/img/projects/iris-ai.jpg"
+  },
+  {
+    "type": "website",
+    "title": "EduMarket Platform",
+    "description": "Multi-user educational marketplace with separate modules for students and platform administration, built so learners can discover and retrieve educational materials in one place. Deployed on Vercel as a live, production-ready application.",
+    "media": "https://github.com/harshil2005x",
+    "role": "Full-stack web development · Vercel",
+    "category": "Web",
+    "image": ""
+  }
+]
